@@ -1,0 +1,102 @@
+[
+  {
+    "awid": "app001",
+    "id": "list001",
+    "name": "Weekly Groceries",
+    "state": "active",
+    "ownerUuIdentity": "user",
+    "members": ["user1", "user2"],
+    "items": [
+      { "id": "item001", "name": "Milk", "bought": false },
+      { "id": "item002", "name": "Bread", "bought": true },
+      { "id": "item003", "name": "Eggs", "bought": false }
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list002",
+    "name": "Party Supplies",
+    "state": "active",
+    "ownerUuIdentity": "user1",
+    "members": ["user"],
+    "items": [
+      { "id": "item004", "name": "Chips", "bought": false },
+      { "id": "item005", "name": "Soda", "bought": false }
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list003",
+    "name": "Archived List Example",
+    "state": "archived",
+    "ownerUuIdentity": "user2",
+    "members": ["user", "user1"],
+    "items": [
+      { "id": "item006", "name": "Old Item 1", "bought": true },
+      { "id": "item007", "name": "Old Item 2", "bought": true }
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list004",
+    "name": "Office Supplies",
+    "state": "active",
+    "ownerUuIdentity": "user3",
+    "members": ["user", "user4"],
+    "items": [
+      { "id": "item008", "name": "Pens", "bought": false },
+      { "id": "item009", "name": "Notebooks", "bought": false }
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list005",
+    "name": "Travel Packing List",
+    "state": "active",
+    "ownerUuIdentity": "user",
+    "members": ["user2", "user3"],
+    "items": [
+      { "id": "item010", "name": "Passport", "bought": true },
+      { "id": "item011", "name": "Sunscreen", "bought": false },
+      { "id": "item012", "name": "Swimsuit", "bought": false }
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list006",
+    "name": "Gym Essentials",
+    "state": "active",
+    "ownerUuIdentity": "user4",
+    "members": ["user1"],
+    "items": [
+      { "id": "item013", "name": "Water Bottle", "bought": true },
+      { "id": "item014", "name": "Towel", "bought": false },
+      { "id": "item015", "name": "Gym Shoes", "bought": false }
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list007",
+    "name": "Birthday Gift Ideas",
+    "state": "archived",
+    "ownerUuIdentity": "user2",
+    "members": ["user", "user4"],
+    "items": [
+      { "id": "item016", "name": "Book", "bought": true },
+      { "id": "item017", "name": "Game", "bought": true }
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list008",
+    "name": "Home Renovation",
+    "state": "active",
+    "ownerUuIdentity": "user1",
+    "members": ["user2", "user3"],
+    "items": [
+      { "id": "item018", "name": "Paint", "bought": false },
+      { "id": "item019", "name": "Brushes", "bought": false },
+      { "id": "item020", "name": "Sandpaper", "bought": true }
+    ]
+  }
+]

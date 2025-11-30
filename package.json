@@ -1,0 +1,22 @@
+{
+  "name": "hw03-be",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "TEST_MODE=true node server.js",
+    "test": "NODE_ENV=test node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "joi": "^18.0.2",
+    "mongoose": "^9.0.0",
+    "uuid": "^13.0.0"
+  }
+}

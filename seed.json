@@ -1,0 +1,104 @@
+[
+  {
+    "awid": "app001",
+    "id": "list-001",
+    "name": "Týdenní nákup rodina",
+    "state": "active",
+    "ownerUuIdentity": "test-user-123",
+    "members": ["user-456", "alice"],
+    "items": [
+      {"id": "item-1", "name": "Mléko plnotučné 3l", "bought": false},
+      {"id": "item-2", "name": "Chleba řezaný", "bought": true},
+      {"id": "item-3", "name": "Vajíčka L 10ks", "bought": false},
+      {"id": "item-4", "name": "Máslo 250g", "bought": false}
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list-002", 
+    "name": "Čisticí prostředky",
+    "state": "active",
+    "ownerUuIdentity": "user-456",
+    "members": ["test-user-123"],
+    "items": [
+      {"id": "item-5", "name": "Savo", "bought": false},
+      {"id": "item-6", "name": "Cif sprej", "bought": true},
+      {"id": "item-7", "name": "W5 prášek", "bought": false}
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list-003",
+    "name": "Večeře - lasagne",
+    "state": "active", 
+    "ownerUuIdentity": "alice",
+    "members": ["bob"],
+    "items": [
+      {"id": "item-8", "name": "Lasagne pláty", "bought": false},
+      {"id": "item-9", "name": "Ragu omáčka 500g", "bought": false},
+      {"id": "item-10", "name": "Sýr parmazán", "bought": true},
+      {"id": "item-11", "name": "Mleté maso", "bought": false}
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list-004",
+    "name": "Pití na týden",
+    "state": "active",
+    "ownerUuIdentity": "test-user-123",
+    "members": [],
+    "items": [
+      {"id": "item-12", "name": "Kofola 2l", "bought": false},
+      {"id": "item-13", "name": "Voda Borjomi 1.5l", "bought": true},
+      {"id": "item-14", "name": "Pivo Pilsner 12ks", "bought": false}
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list-005",
+    "name": "Silvestr 2025",
+    "state": "active",
+    "ownerUuIdentity": "bob",
+    "members": ["test-user-123", "user-456"],
+    "items": [
+      {"id": "item-15", "name": "Petardy", "bought": false},
+      {"id": "item-16", "name": "Šampaňské", "bought": false},
+      {"id": "item-17", "name": "Oštěp", "bought": true},
+      {"id": "item-18", "name": "Losos", "bought": false}
+    ]
+  },
+  {
+    "awid": "app001",
+    "id": "list-006",
+    "name": "Vánoční pečení",
+    "state": "archived",
+    "ownerUuIdentity": "alice",
+    "members": [],
+    "items": []
+  },
+  {
+    "awid": "app001",
+    "id": "list-007",
+    "name": "Sportovní výživa",
+    "state": "active",
+    "ownerUuIdentity": "user-456",
+    "members": [],
+    "items": [
+      {"id": "item-19", "name": "Proteín vanilka", "bought": false},
+      {"id": "item-20", "name": "BCAA", "bought": true}
+    ]
+  },
+  {
+    "awid": "app001", 
+    "id": "list-008",
+    "name": "Párty pro tým",
+    "state": "active",
+    "ownerUuIdentity": "test-user-123",
+    "members": ["member-789", "bob"],
+    "items": [
+      {"id": "item-21", "name": "Chipsy", "bought": false},
+      {"id": "item-22", "name": "Dipy", "bought": false},
+      {"id": "item-23", "name": "Pivo radler", "bought": true}
+    ]
+  }
+]
